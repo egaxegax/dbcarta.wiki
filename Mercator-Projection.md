@@ -1,0 +1,1 @@
+![MercatorProjection](http://img-fotki.yandex.ru/get/9066/136640652.0/0_e1cd0_daee93be_XL.png "Mercator Projection")
