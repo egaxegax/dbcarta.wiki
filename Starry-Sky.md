@@ -1,1 +1,1 @@
-![StarrySky](http://img-fotki.yandex.ru/get/9066/136640652.0/0_e1cd2_ae1311cc_XL.png "StarrySky")
+![StarrySky](http://img-fotki.yandex.ru/get/9066/136640652.0/0_e1cd2_ae1311cc_XL.png "Starry Sky")
