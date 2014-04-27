@@ -1,0 +1,1 @@
+![colorized](http://dbcarta.googlecode.com/svn/wiki/img/test_wkt.png "Colorized")
