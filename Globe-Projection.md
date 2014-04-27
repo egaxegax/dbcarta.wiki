@@ -1,0 +1,1 @@
+![GlobeProjection](http://img-fotki.yandex.ru/get/9062/136640652.0/0_e1ccd_7b12d07a_XL.png "Globe Projection")
