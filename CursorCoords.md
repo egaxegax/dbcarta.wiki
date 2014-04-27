@@ -1,0 +1,1 @@
+![CursorCoords](http://img-fotki.yandex.ru/get/9753/136640652.0/0_e1cd1_f8357616_XL.png "Cursor Coords")
