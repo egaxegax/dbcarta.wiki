@@ -1,1 +1,1 @@
-<img src="http://dbcarta.googlecode.com/svn/wiki/img/test_wkt.png" />
+![colorized](http://img-fotki.yandex.ru/get/9066/136640652.0/0_e1cd3_d0888712_L.png "Colorized")
