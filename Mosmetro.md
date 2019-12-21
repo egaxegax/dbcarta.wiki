@@ -1,0 +1,1 @@
+![Mosmetro](https://content.foto.my.mail.ru/bk/egax/76/h-82.jpg)
